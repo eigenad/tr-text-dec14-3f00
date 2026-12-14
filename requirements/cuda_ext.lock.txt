@@ -1,0 +1,2 @@
+# CUDA extension built against base torch+cu128 with --no-build-isolation (matches G.O.D validator.dockerfile).
+causal-conv1d==1.6.2.post1 --hash=sha256:245e314ea21064ded7a5bf6b3b842b644aa6f92e45cecfe3e935629744c35ff4
